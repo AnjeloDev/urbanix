@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | URBANIX</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">URBANIX</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+            <a href="cart.html" id="cart-count">Bag (0)</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <section class="cart-page">
+
+        <div class="cart-heading">
+            <p>YOUR SELECTION</p>
+            <h1>SHOPPING CART</h1>
+        </div>
+
+        <div class="cart-layout">
+
+            <div class="cart-items">
+                <div class="cart-table-heading">
+                    <span>PRODUCT</span>
+                    <span>PRICE</span>
+                    <span>QUANTITY</span>
+                    <span>TOTAL</span>
+                </div>
+
+                <div id="cart-items-container"></div>
+
+                <a href="shop.html" class="continue-shopping">
+                    ← CONTINUE SHOPPING
+                </a>
+            </div>
+
+            <div class="cart-summary">
+                <h2>CART SUMMARY</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">$0.00</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>Calculated later</span>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span id="cart-total">$0.00</span>
+                </div>
+
+                <button type="button" class="checkout-button">
+                    PROCEED TO CHECKOUT
+                </button>
+
+                <p>Demo checkout — no real payments.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>URBANIX</h2>
+            <p>Modern essentials. Timeless style.</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>EXPLORE</h3>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About Us</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>SUPPORT</h3>
+            <a href="contact.html">Contact Us</a>
+            
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 URBANIX. Demo store. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

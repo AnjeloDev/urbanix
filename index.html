@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBANIX | Modern Fashion</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Allura&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        <p>♧ &nbsp; Free shipping on orders over $50</p>
+        <div>
+            <span>USD</span>
+            <span>English</span>
+        </div>
+    </div>
+
+<main>
+
+    <section class="hero">
+
+        <header class="hero-header">
+            <a href="index.html" class="logo">URBANIX</a>
+
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="shop.html" aria-label="Search">⌕</a>
+                <a href="cart.html" aria-label="Cart">♙</a>
+                <a href="cart.html" id="cart-count">Bag (0)</a>
+            </div>
+        </header>
+
+        <div class="hero-content">
+            <p class="hero-subtitle">NEW COLLECTION</p>
+
+            <h1>
+                <span class="signature-text">Timeless Style.</span><br>
+                <em class="hero-highlight">Modern You.</em>
+            </h1>
+
+            <p class="hero-description">
+                Premium fashion. Effortless confidence.
+            </p>
+
+            <a href="shop.html" class="hero-button">
+                Shop the Collection &nbsp; →
+            </a>
+        </div>
+
+        <div class="hero-bottom">
+            <span id="slide-number">01 / 03</span>
+            <div class="hero-line"></div>
+            <div class="hero-arrows">
+                <button type="button" aria-label="Previous">←</button>
+                <button type="button" aria-label="Next">→</button>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="categories">
+
+        <div class="section-heading scroll-reveal">
+            <p>EXPLORE OUR COLLECTION</p>
+            <h2>SHOP BY CATEGORY</h2>
+        </div>
+
+        <div class="category-grid">
+            <a href="shop.html?category=tshirt" class="category-card scroll-reveal delay-1">
+                <img src="images/tshirt.jpg" alt="T-shirts">
+                <h3>T-SHIRTS</h3>
+            </a>
+
+            <a href="shop.html?category=hoodie" class="category-card scroll-reveal delay-2">
+                <img src="images/hoodie.jpg" alt="Hoodies">
+                <h3>HOODIES</h3>
+            </a>
+
+            <a href="shop.html?category=sneakers" class="category-card scroll-reveal delay-3">
+                <img src="images/sneakers.jpg" alt="Sneakers">
+                <h3>SNEAKERS</h3>
+            </a>
+
+            <a href="shop.html?category=watch" class="category-card scroll-reveal delay-3">
+                <img src="images/watch.jpg" alt="Watches">
+                <h3>WATCHES</h3>
+            </a>
+        </div>
+
+    </section>
+
+    <section class="featured-products">
+
+        <div class="section-heading scroll-reveal">
+            <p>HANDPICKED FOR YOU</p>
+            <h2>FEATURED PRODUCTS</h2>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card scroll-reveal delay-1">
+                <div class="product-image">
+                    <a href="product.html">
+                        <img src="images/tshirt.jpg" alt="Essential Black T-Shirt">
+                    </a>
+                </div>
+                <h3>Essential Black T-Shirt</h3>
+                <p class="product-price">$25.00</p>
+                <button type="button" class="add-cart"
+                    data-name="Essential Black T-Shirt"
+                    data-price="25"
+                    data-image="images/tshirt.jpg">ADD TO CART</button>
+            </div>
+
+            <div class="product-card scroll-reveal delay-2">
+                <div class="product-image">
+                    <img src="images/hoodie.jpg" alt="Oversized Hoodie">
+                </div>
+                <h3>Oversized Hoodie</h3>
+                <p class="product-price">$45.00</p>
+                <button type="button" class="add-cart"
+                    data-name="Oversized Hoodie"
+                    data-price="45"
+                    data-image="images/hoodie.jpg">ADD TO CART</button>
+            </div>
+
+            <div class="product-card scroll-reveal delay-3">
+                <div class="product-image">
+                    <img src="images/sneakers.jpg" alt="Urban Sneakers">
+                </div>
+                <h3>Urban Sneakers</h3>
+                <p class="product-price">$65.00</p>
+                <button type="button" class="add-cart"
+                    data-name="Urban Sneakers"
+                    data-price="65"
+                    data-image="images/sneakers.jpg">ADD TO CART</button>
+            </div>
+
+            <div class="product-card scroll-reveal delay-3">
+                <div class="product-image">
+                    <img src="images/watch.jpg" alt="Classic Wristwatch">
+                </div>
+                <h3>Classic Wristwatch</h3>
+                <p class="product-price">$55.00</p>
+                <button type="button" class="add-cart"
+                    data-name="Classic Wristwatch"
+                    data-price="55"
+                    data-image="images/watch.jpg">ADD TO CART</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="promo-banner">
+        <div class="promo-content scroll-reveal">
+            <p class="promo-label">LIMITED COLLECTION</p>
+            <h2>MAKE EVERY<br>DAY YOURS.</h2>
+            <p>
+                Discover timeless essentials.
+                Find your style with URBANIX.
+            </p>
+            <a href="shop.html" class="promo-button">EXPLORE COLLECTION</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand scroll-reveal">
+            <h2>URBANIX</h2>
+            <p>
+                Modern essentials. Timeless style.
+                Discover fashion that defines you.
+            </p>
+        </div>
+
+        <div class="footer-column scroll-reveal delay-1">
+            <h3>EXPLORE</h3>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="shop.html">Collections</a>
+            <a href="about.html">About Us</a>
+        </div>
+
+        <div class="footer-column scroll-reveal delay-2">
+            <h3>SUPPORT</h3>
+            <a href="contact.html">Contact Us</a>
+           
+        </div>
+
+     
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 URBANIX. Demo store. All rights reserved.</p>
+        <p>Designed for modern living.</p>
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

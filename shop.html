@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | URBANIX</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">URBANIX</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="cart.html" id="cart-count">Bag (0)</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="shop-header">
+            <p>EXPLORE URBANIX</p>
+            <h1>SHOP ALL</h1>
+            <p>Discover modern essentials for your everyday style.</p>
+        </section>
+
+        <section class="shop-container">
+
+            <aside class="shop-sidebar">
+
+                <h2>CATEGORIES</h2>
+
+                <ul>
+                   <li><a href="#" data-filter="all">All Products</a></li>
+<li><a href="#" data-filter="tshirt">T-Shirts</a></li>
+<li><a href="#" data-filter="hoodie">Hoodies</a></li>
+<li><a href="#" data-filter="sneakers">Sneakers</a></li>
+<li><a href="#" data-filter="watch">Watches</a></li>
+                </ul>
+
+                <div class="filter-section">
+                    <h2>PRICE RANGE</h2>
+                    <p>Explore products across different prices.</p>
+                   <input type="range" id="price-range" min="0" max="200" value="200" aria-label="Maximum price">
+<p id="price-label">$0 — $200</p>
+                </div>
+
+            </aside>
+
+            <div class="shop-products">
+
+                <div class="shop-toolbar">
+                   <p id="product-count">Showing 4 products</p>
+                   <select id="sort-products" aria-label="Sort products">
+    <option value="featured">Featured</option>
+    <option value="low">Price: Low to High</option>
+    <option value="high">Price: High to Low</option>
+    <option value="newest">Newest</option>
+</select>
+                </div>
+
+                <div class="product-grid">
+
+                    <div class="product-card" data-category="tshirt">
+                        <div class="product-image">
+                            <a href="product.html">
+                                <img src="images/tshirt.jpg" alt="Essential Black T-Shirt">
+                            </a>
+                        </div>
+                        <h3>Essential Black T-Shirt</h3>
+                        <p class="product-price">$25.00</p>
+                        <button type="button" class="add-cart"
+                            data-name="Essential Black T-Shirt"
+                            data-price="25"
+                            data-image="images/tshirt.jpg">ADD TO CART</button>
+                    </div>
+
+                    <div class="product-card" data-category="hoodie">
+                        <div class="product-image">
+                            <img src="images/hoodie.jpg" alt="Oversized Hoodie">
+                        </div>
+                        <h3>Oversized Hoodie</h3>
+                        <p class="product-price">$45.00</p>
+                        <button type="button" class="add-cart"
+                            data-name="Oversized Hoodie"
+                            data-price="45"
+                            data-image="images/hoodie.jpg">ADD TO CART</button>
+                    </div>
+
+                    <div class="product-card" data-category="sneakers">
+                        <div class="product-image">
+                            <img src="images/sneakers.jpg" alt="Urban Sneakers">
+                        </div>
+                        <h3>Urban Sneakers</h3>
+                        <p class="product-price">$65.00</p>
+                        <button type="button" class="add-cart"
+                            data-name="Urban Sneakers"
+                            data-price="65"
+                            data-image="images/sneakers.jpg">ADD TO CART</button>
+                    </div>
+
+                    <div class="product-card" data-category="watch">
+                        <div class="product-image">
+                            <img src="images/watch.jpg" alt="Classic Wristwatch">
+                        </div>
+                        <h3>Classic Wristwatch</h3>
+                        <p class="product-price">$55.00</p>
+                        <button type="button" class="add-cart"
+                            data-name="Classic Wristwatch"
+                            data-price="55"
+                            data-image="images/watch.jpg">ADD TO CART</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
